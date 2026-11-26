@@ -1,11 +1,42 @@
-<!DOCTYPE html>
-<html lang="no">
+<!doctype html>
+<html lang="nn">
 <head>
-    <title>Apologies for the Lack of Content</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Øv til Kjemiolympiaden | Kjemikar</title>
+    <link rel="stylesheet" href="quiz.css">
+    <script src="quiz.js" defer></script>
 </head>
 <body>
-    <h1>Apologies for the Lack of Content</h1>
-    <p>We apologize for the inconvenience, but this page is currently under construction and does not have any content yet.</p>
-    <p>Please check back later for updates.</p>
+    <header class="site-header">
+        <a href="../index.html">← Kjemikar</a>
+    </header>
+    <main>
+        <h1>Øv til Kjemiolympiaden</h1>
+        <p>Få ei tilfeldig oppgåve frå første runde, og sjekk svaret ditt.</p>
+        <section class="quiz" aria-label="Flervalsoppgåve">
+            <h2 id="question-title" tabindex="-1" hidden></h2>
+            <img id="question-image" alt="" hidden>
+            <form id="answer-form" hidden>
+                <fieldset>
+                    <legend>Vel eit svar</legend>
+                    <div class="choices">
+                        <label><input type="radio" name="answer" value="A" required> A</label>
+                        <label><input type="radio" name="answer" value="B"> B</label>
+                        <label><input type="radio" name="answer" value="C"> C</label>
+                        <label><input type="radio" name="answer" value="D"> D</label>
+                    </div>
+                </fieldset>
+                <button id="check-answer" type="submit" disabled>Sjekk svaret</button>
+            </form>
+            <p id="feedback" role="status"></p>
+            <button id="next-question" type="button" hidden>Neste oppgåve</button>
+            <button id="retry" type="button" hidden>Prøv igjen</button>
+            <noscript><p>Slå på JavaScript i nettlesaren for å bruke quizen.</p></noscript>
+        </section>
+        <footer>
+            <a href="https://foreninger.uio.no/kjemiolympiaden/oppgaver/">Kjelde: Kjemiolympiaden sine tidlegare oppgåver og fasitar</a>
+        </footer>
+    </main>
 </body>
 </html>
